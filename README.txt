@@ -1,3 +1,12 @@
-星布谷地懶人手冊 V4.0.1
-修正 V4.0.0 星球、水域、季節風景背景未載入問題，改用較小的內嵌 WebP，保留所有既有功能及圖示。
-解壓縮後覆蓋 GitHub 根目錄 index.html，README.txt 可一併上傳。
+星布谷地懶人手冊 V4.1.1（手機上傳拆分版）
+介面與 V4.1.0 相同，遊戲圖示原始資料不變。
+請將以下所有檔案一次上傳至 GitHub 儲存庫根目錄，再按 Commit changes：
+index.html
+art-v410-01.js
+art-v410-02.js
+art-v410-03.js
+art-v410-04.js
+art-v410-05.js
+art-v410-06.js
+README.txt（可選）
+所有 JS 皆為必要檔案，不可只上傳 index.html。後續若未更新圖片資料，只需上傳新版 index.html。
