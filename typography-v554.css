@@ -1,0 +1,9 @@
+/* V5.5.4 — self-hosted fonts, Traditional Chinese; all original layouts retained. */
+@font-face{font-family:GuideHand;src:url("naikai-title-v554.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:GuideRound;src:url("huninn-ui-v554.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+:root{--guide-ui:GuideRound,"PingFang TC","Microsoft JhengHei",system-ui,sans-serif;--round-title:GuideHand,GuideRound,"PingFang TC","Microsoft JhengHei",system-ui,sans-serif}
+body{font-family:var(--guide-ui)}
+button,input,select,textarea{font-family:var(--guide-ui)}
+h1,h2,.brand-home h1,#app>h2,.home-section-title h2,.v2-tile .tile-title,.season-feature .season-copy b,.season-card .season-copy b,.planets .planet b,.galaxy-tile b,.fruit-tab-grid b,.season-link-card b,.fish-water-label,#fishResults .fish-folder-tile b{font-family:var(--round-title);font-weight:700;letter-spacing:0}
+#app .filter-panel>summary,#app .pricing-info>summary,.visual-recipe-grid>.visual-recipe .recipe-name h3,.dream-preview,.season-header b{font-family:var(--guide-ui)}
+input[type=number],.price,.fish-price,.bug-price,.earn-table{font-variant-numeric:tabular-nums}
